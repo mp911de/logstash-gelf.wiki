@@ -12,9 +12,14 @@ Prerequisites:
 * Maven
 
 Procedure:
+
 1. Checkin and push everything
 2. mvn clean && mvn release:prepare
 3. Increment the versions
 4. mvn release:perform
 5. Close and Release the staging repo on Sonatype's OSS
+6. Write release notes (GitHub) and upload final jar & JBoss7 module zip.
+7. Announce release
+
+
 
