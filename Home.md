@@ -1,6 +1,7 @@
 Welcome to the logstash-gelf wiki!
 
-
+## More Docs
+The project site at http://logging.paluch.biz 
 ## Contribute
 Feel free to submit a pull-request at any time. I used the JBoss AS7 formatting rules (see as7formatter.xml) to keep the code formatted the same way.
 
